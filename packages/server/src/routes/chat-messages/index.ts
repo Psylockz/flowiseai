@@ -13,6 +13,6 @@ router.get(['/', '/:id'], chatMessageController.getAllChatMessages)
 router.put(['/abort/', '/abort/:chatflowid/:chatid'], chatMessageController.abortChatMessage)
 
 // DELETE
-router.delete(['/', '/:id'], chatMessageController.removeAllChatMessages)
+router.delete(['/:id'], chatMessageController.removeAllChatMessages)
 
 export default router
